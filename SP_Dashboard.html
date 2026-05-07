@@ -107,6 +107,10 @@ body{font-family:var(--sans);background:var(--bg);color:var(--navy);min-height:1
 .bkp{font-size:11px;color:var(--muted);width:34px;text-align:right}
 /* DONUT */
 .dsec{display:flex;align-items:center;justify-content:center;gap:20px;padding:14px 19px 20px}
+.dsec.chart-pending{min-height:122px;padding:20px 19px}
+.dsec.chart-pending svg{display:none}
+.dsec.chart-pending .dleg{width:100%;align-items:center;text-align:center}
+.chart-empty{font-size:12px;color:var(--muted);font-weight:500}
 .dleg{display:flex;flex-direction:column;gap:8px}
 .dlr{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--slate)}
 .dls{width:9px;height:9px;border-radius:2px;flex-shrink:0}
@@ -264,14 +268,14 @@ tr.client-row:hover td:first-child{border-left:3px solid var(--teal-mid)}
       <div class="panel">
         <div class="ph2"><div class="ptl">Checkpoint Progress</div><span class="badge b-teal" id="chk-badge">—</span></div>
         <div class="bkd" id="chk-breakdown"><div class="empty" style="padding:20px"><div class="et">Connect CSV</div></div></div>
-        <div class="dsec"><svg id="chk-donut" width="88" height="88" viewBox="0 0 88 88"></svg><div class="dleg" id="chk-legend"><div style="font-size:11px;color:var(--muted)">Connect CSV</div></div></div>
+        <div class="dsec chart-pending"><svg id="chk-donut" width="88" height="88" viewBox="0 0 88 88"></svg><div class="dleg" id="chk-legend"><div class="chart-empty">Connect CSV</div></div></div>
       </div>
 
       <!-- Status breakdown -->
       <div class="panel">
         <div class="ph2"><div class="ptl">Client Status Breakdown</div></div>
         <div class="bkd" id="status-bkd"><div class="empty" style="padding:20px"><div class="et">Connect CSV</div></div></div>
-        <div class="dsec"><svg id="status-donut" width="88" height="88" viewBox="0 0 88 88"></svg><div class="dleg" id="status-legend"><div style="font-size:11px;color:var(--muted)">Connect CSV</div></div></div>
+        <div class="dsec chart-pending"><svg id="status-donut" width="88" height="88" viewBox="0 0 88 88"></svg><div class="dleg" id="status-legend"><div class="chart-empty">Connect CSV</div></div></div>
       </div>
     </div>
 
@@ -735,6 +739,7 @@ function renderStatusBreakdown(){
 
 function renderDonut(svgId,legId,counts,colors,labels,total){
   var svg=document.getElementById(svgId);
+  if(svg&&svg.parentElement) svg.parentElement.classList.remove('chart-pending');
   var cx=44,cy=44,r=34,inn=22,angle=-Math.PI/2,paths='';
   var tot=total||counts.reduce(function(a,b){return a+b},0)||1;
   counts.forEach(function(count,i){
