@@ -1,0 +1,201 @@
+Log_ID,Date_of_Call,Client_ID,Client_Name,Interaction_Type,Outcome,Staff_Notes
+LOG-0200,2026-04-01,SP-007,Clifton Bauer,3-Month Check-in,Completed,Clifton had fun with new friends today
+LOG-0199,2026-04-01,SP-006,Reginald Bellamy,3-Month Check-in,Completed,Reginald had fun with new friends
+LOG-0198,2026-04-01,SP-006,Reginald Bellamy,3-Month Check-in,Completed,Reginald had fun meeting new friends
+LOG-0197,2026-04-01,SP-006,Reginald Bellamy,3-Month Check-in,Completed,
+LOG-0196,2026-03-30,SP-101,Sally Smithe,3-Month Check-in,Completed,notes
+LOG-0001,2024-12-22,SP-001,Vernon Tremblay,3-Month Check-in,Declined,Client mentioned mobility challenges. Escalated to care team.
+LOG-0002,2025-02-24,SP-001,Vernon Tremblay,12-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0003,2025-09-02,SP-002,Irene Nguyen,3-Month Check-in,No Answer,Client is doing well. Expressed interest in joining the Bridge Club.
+LOG-0004,2025-11-08,SP-002,Irene Nguyen,6-Month Check-in,Completed,Discussed upcoming Art Therapy at the centre. Client enthusiastic.
+LOG-0005,2024-09-30,SP-003,Karl Yuen,6-Month Check-in,Rescheduled,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0006,2025-01-15,SP-003,Karl Yuen,6-Month Check-in,Declined,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0007,2025-04-05,SP-004,Ernest Rossi,3-Month Check-in,Left Voicemail,Good conversation. Client asked about volunteer opportunities.
+LOG-0008,2025-06-17,SP-004,Ernest Rossi,3-Month Check-in,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0009,2025-08-22,SP-004,Ernest Rossi,6-Month Check-in,Declined,Discussed care plan. Next check-in scheduled.
+LOG-0010,2025-04-12,SP-005,Sylvia Deschamps,Unscheduled / Other,No Answer,Client reported feeling more connected to community.
+LOG-0011,2026-01-29,SP-006,Reginald Bellamy,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0012,2026-01-13,SP-007,Clifton Bauer,3-Month Check-in,Completed,Caregiver also present on call. Both doing well.
+LOG-0013,2024-06-01,SP-008,Ina Popescu,Unscheduled / Other,Completed,Client shared positive feedback about the programme.
+LOG-0014,2024-08-21,SP-008,Ina Popescu,Unscheduled / Other,Rescheduled,Caregiver also present on call. Both doing well.
+LOG-0015,2024-10-20,SP-008,Ina Popescu,3-Month Check-in,No Answer,Referred to the Walking Programme. Will follow up next cycle.
+LOG-0016,2025-05-12,SP-009,Wallace Novak,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0017,2025-08-02,SP-009,Wallace Novak,6-Month Check-in,Left Voicemail,Caregiver also present on call. Both doing well.
+LOG-0018,2025-10-02,SP-009,Wallace Novak,3-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0019,2025-05-15,SP-010,Clifford Zukerman,6-Month Check-in,No Answer,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0020,2025-09-01,SP-010,Clifford Zukerman,6-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0021,2025-12-19,SP-011,Norman Diallo,3-Month Check-in,No Answer,Client is doing well. Expressed interest in joining the Wellness Programme.
+LOG-0022,2024-12-29,SP-012,Milton Picard,6-Month Check-in,Declined,Client is adjusting well to bereavement group.
+LOG-0023,2025-03-05,SP-012,Milton Picard,3-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0024,2025-05-24,SP-012,Milton Picard,3-Month Check-in,Completed,Client shared positive feedback about the programme.
+LOG-0025,2025-08-09,SP-012,Milton Picard,6-Month Check-in,Left Voicemail,Client shared positive feedback about the programme.
+LOG-0026,2024-10-14,SP-013,Cora Picard,6-Month Check-in,Rescheduled,Referred to the Digital Literacy Workshop. Will follow up next cycle.
+LOG-0027,2025-01-09,SP-013,Cora Picard,Unscheduled / Other,Declined,Discussed upcoming the Reading Group at the centre. Client enthusiastic.
+LOG-0028,2025-04-20,SP-013,Cora Picard,12-Month Check-in,Completed,Flagged for follow-up with social worker re: housing concerns.
+LOG-0029,2025-07-16,SP-013,Cora Picard,6-Month Check-in,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0030,2025-12-16,SP-014,Beatrix Murphy,3-Month Check-in,Left Voicemail,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0031,2026-03-06,SP-014,Beatrix Murphy,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0032,2024-06-27,SP-015,Raymond O'Brien,3-Month Check-in,Left Voicemail,Discussed upcoming the Reading Group at the centre. Client enthusiastic.
+LOG-0033,2024-09-01,SP-015,Raymond O'Brien,Unscheduled / Other,Completed,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0034,2024-12-05,SP-015,Raymond O'Brien,6-Month Check-in,No Answer,Client is doing well. Expressed interest in joining the Peer Support Group.
+LOG-0035,2025-02-24,SP-015,Raymond O'Brien,6-Month Check-in,Left Voicemail,Discussed care plan. Next check-in scheduled.
+LOG-0036,2026-01-04,SP-016,Marjorie Popescu,3-Month Check-in,Rescheduled,Good conversation. Client asked about volunteer opportunities.
+LOG-0037,2026-03-24,SP-016,Marjorie Popescu,6-Month Check-in,No Answer,Client mentioned mobility challenges. Escalated to care team.
+LOG-0038,2025-09-25,SP-017,Lloyd Achebe,3-Month Check-in,No Answer,Client reported feeling more connected to community.
+LOG-0039,2024-06-18,SP-018,Sylvia Patel,Unscheduled / Other,Left Voicemail,Client shared positive feedback about the programme.
+LOG-0040,2024-11-28,SP-019,Howard O'Brien,6-Month Check-in,Declined,Client expressed gratitude for regular contact.
+LOG-0041,2025-03-09,SP-019,Howard O'Brien,6-Month Check-in,Declined,Reached client on callback after initial missed attempt.
+LOG-0042,2025-03-27,SP-020,Ethel Bellamy,12-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0043,2025-07-23,SP-020,Ethel Bellamy,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0044,2025-11-15,SP-020,Ethel Bellamy,12-Month Check-in,Left Voicemail,No significant concerns. Regular check-in completed.
+LOG-0045,2024-11-01,SP-021,Nathan Mensah,12-Month Check-in,No Answer,Client is doing well. Expressed interest in joining the Reading Group.
+LOG-0046,2024-06-03,SP-022,Arnold Kowalski,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0047,2024-09-17,SP-022,Arnold Kowalski,6-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0048,2024-09-19,SP-023,Frances Khalil,3-Month Check-in,Declined,Caregiver also present on call. Both doing well.
+LOG-0049,2025-08-31,SP-024,Clifton Picard,6-Month Check-in,No Answer,Good conversation. Client asked about volunteer opportunities.
+LOG-0050,2025-10-18,SP-025,Eleanor Rashid,3-Month Check-in,Left Voicemail,Reached client on callback after initial missed attempt.
+LOG-0051,2024-08-20,SP-026,Beatrice Bauer,6-Month Check-in,Declined,Client shared positive feedback about the programme.
+LOG-0052,2024-11-06,SP-027,Ida Kaur,3-Month Check-in,Completed,Client shared positive feedback about the programme.
+LOG-0053,2025-08-05,SP-028,Velma Bergström,3-Month Check-in,Left Voicemail,No significant concerns. Regular check-in completed.
+LOG-0054,2025-10-11,SP-028,Velma Bergström,12-Month Check-in,Left Voicemail,Client is doing well. Expressed interest in joining the Digital Literacy Workshop.
+LOG-0055,2025-12-21,SP-028,Velma Bergström,6-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0056,2026-03-23,SP-028,Velma Bergström,3-Month Check-in,Left Voicemail,Reached client on callback after initial missed attempt.
+LOG-0057,2025-07-04,SP-029,Beatrice O'Brien,3-Month Check-in,Left Voicemail,Client is doing well. Expressed interest in joining the Digital Literacy Workshop.
+LOG-0058,2025-10-08,SP-029,Beatrice O'Brien,6-Month Check-in,Declined,Good conversation. Client asked about volunteer opportunities.
+LOG-0059,2026-01-02,SP-029,Beatrice O'Brien,6-Month Check-in,Completed,Referred to the Reading Group. Will follow up next cycle.
+LOG-0060,2024-08-14,SP-030,Velma Achebe,3-Month Check-in,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0061,2025-08-25,SP-031,Florence Bauer,6-Month Check-in,Completed,Client shared positive feedback about the programme.
+LOG-0062,2024-10-04,SP-032,Hazel Magnusson,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0063,2024-12-07,SP-032,Hazel Magnusson,6-Month Check-in,No Answer,Reached client on callback after initial missed attempt.
+LOG-0064,2025-02-17,SP-032,Hazel Magnusson,3-Month Check-in,Declined,Flagged for follow-up with social worker re: housing concerns.
+LOG-0065,2025-04-15,SP-033,Ina Leblanc,3-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0066,2024-08-06,SP-034,Cecil Johansson,3-Month Check-in,Declined,Discussed care plan. Next check-in scheduled.
+LOG-0067,2025-06-12,SP-035,Audrey Nguyen,6-Month Check-in,Declined,Caregiver also present on call. Both doing well.
+LOG-0068,2025-10-09,SP-035,Audrey Nguyen,12-Month Check-in,Declined,Flagged for follow-up with social worker re: housing concerns.
+LOG-0069,2025-02-25,SP-036,Marjorie Patel,6-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0070,2025-05-26,SP-036,Marjorie Patel,Unscheduled / Other,Completed,Client is adjusting well to bereavement group.
+LOG-0071,2026-01-31,SP-037,Murray Kowalski,6-Month Check-in,No Answer,Discussed upcoming the Knitting Circle at the centre. Client enthusiastic.
+LOG-0072,2025-06-26,SP-038,Ida Fernandez,6-Month Check-in,Rescheduled,Discussed upcoming the Reading Group at the centre. Client enthusiastic.
+LOG-0073,2024-04-18,SP-039,Ethel Fernandez,6-Month Check-in,Rescheduled,Reached client on callback after initial missed attempt.
+LOG-0074,2024-07-28,SP-039,Ethel Fernandez,6-Month Check-in,No Answer,Client reported feeling more connected to community.
+LOG-0075,2025-02-01,SP-040,Theodore Novak,Unscheduled / Other,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0076,2024-10-14,SP-041,Ethel Nkemdirim,3-Month Check-in,No Answer,No significant concerns. Regular check-in completed.
+LOG-0077,2026-02-17,SP-042,Florence Müller,3-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0078,2025-09-18,SP-043,Winifred Murphy,3-Month Check-in,Declined,Discussed care plan. Next check-in scheduled.
+LOG-0079,2025-12-28,SP-043,Winifred Murphy,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0080,2025-12-24,SP-044,Edith Nguyen,Unscheduled / Other,Completed,Referred to the Peer Support Group. Will follow up next cycle.
+LOG-0081,2026-03-15,SP-044,Edith Nguyen,12-Month Check-in,Completed,Discussed upcoming the Peer Support Group at the centre. Client enthusiastic.
+LOG-0082,2026-02-19,SP-045,Ralph Nakamura,3-Month Check-in,Rescheduled,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0083,2024-08-10,SP-046,Vera Bergström,12-Month Check-in,Left Voicemail,Reached client on callback after initial missed attempt.
+LOG-0084,2024-11-30,SP-046,Vera Bergström,3-Month Check-in,Declined,No significant concerns. Regular check-in completed.
+LOG-0085,2025-03-12,SP-046,Vera Bergström,3-Month Check-in,Completed,Good conversation. Client asked about volunteer opportunities.
+LOG-0086,2025-06-03,SP-046,Vera Bergström,3-Month Check-in,Left Voicemail,Referred to the Walking Programme. Will follow up next cycle.
+LOG-0087,2024-09-14,SP-047,Cora Andersen,3-Month Check-in,Completed,Client reported feeling more connected to community.
+LOG-0088,2024-12-01,SP-047,Cora Andersen,6-Month Check-in,No Answer,Client expressed gratitude for regular contact.
+LOG-0089,2025-03-24,SP-047,Cora Andersen,3-Month Check-in,Declined,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0090,2024-12-18,SP-048,Reginald Magnusson,6-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0091,2025-02-26,SP-048,Reginald Magnusson,Unscheduled / Other,Completed,No significant concerns. Regular check-in completed.
+LOG-0092,2025-06-12,SP-048,Reginald Magnusson,6-Month Check-in,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0093,2024-12-05,SP-049,Bertha Lagrange,Unscheduled / Other,No Answer,Client shared positive feedback about the programme.
+LOG-0094,2025-02-17,SP-049,Bertha Lagrange,3-Month Check-in,No Answer,Reached client on callback after initial missed attempt.
+LOG-0095,2025-06-14,SP-049,Bertha Lagrange,3-Month Check-in,Declined,Client expressed gratitude for regular contact.
+LOG-0096,2025-06-17,SP-050,Arthur Nkemdirim,Unscheduled / Other,Left Voicemail,Client is adjusting well to bereavement group.
+LOG-0097,2025-09-17,SP-050,Arthur Nkemdirim,3-Month Check-in,Completed,Reached client on callback after initial missed attempt.
+LOG-0098,2025-10-18,SP-051,Opal Rossi,Unscheduled / Other,Left Voicemail,Client is doing well. Expressed interest in joining the Digital Literacy Workshop.
+LOG-0099,2026-01-21,SP-051,Opal Rossi,12-Month Check-in,No Answer,Flagged for follow-up with social worker re: housing concerns.
+LOG-0100,2025-05-20,SP-052,Ralph Mensah,3-Month Check-in,No Answer,Caregiver also present on call. Both doing well.
+LOG-0101,2025-06-24,SP-053,Rose Achebe,Unscheduled / Other,No Answer,Discussed upcoming Art Therapy at the centre. Client enthusiastic.
+LOG-0102,2025-10-18,SP-053,Rose Achebe,6-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0103,2025-06-11,SP-054,Alice Novak,3-Month Check-in,Completed,Good conversation. Client asked about volunteer opportunities.
+LOG-0104,2025-08-11,SP-054,Alice Novak,Unscheduled / Other,Declined,Client mentioned mobility challenges. Escalated to care team.
+LOG-0105,2024-05-04,SP-055,Harvey Kowalski,Unscheduled / Other,No Answer,Client is doing well. Expressed interest in joining the Knitting Circle.
+LOG-0106,2024-08-16,SP-055,Harvey Kowalski,Unscheduled / Other,No Answer,Client expressed gratitude for regular contact.
+LOG-0107,2024-11-12,SP-055,Harvey Kowalski,3-Month Check-in,Completed,Client shared positive feedback about the programme.
+LOG-0108,2026-03-20,SP-056,Roland Tremblay,6-Month Check-in,Left Voicemail,Reached client on callback after initial missed attempt.
+LOG-0109,2026-02-28,SP-057,Herbert Rashid,3-Month Check-in,Completed,Referred to the Reading Group. Will follow up next cycle.
+LOG-0110,2024-08-19,SP-058,Reginald Kovacs,3-Month Check-in,No Answer,Client is adjusting well to bereavement group.
+LOG-0111,2024-11-25,SP-058,Reginald Kovacs,12-Month Check-in,No Answer,Reached client on callback after initial missed attempt.
+LOG-0112,2025-08-17,SP-059,Alma Mensah,3-Month Check-in,Rescheduled,Referred to the Gardening Club. Will follow up next cycle.
+LOG-0113,2025-01-13,SP-060,Roy Chen,6-Month Check-in,Left Voicemail,No significant concerns. Regular check-in completed.
+LOG-0114,2025-08-04,SP-061,Ernest Yuen,6-Month Check-in,Completed,Reached client on callback after initial missed attempt.
+LOG-0115,2025-10-27,SP-061,Ernest Yuen,3-Month Check-in,Declined,Client expressed gratitude for regular contact.
+LOG-0116,2026-01-19,SP-061,Ernest Yuen,12-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0117,2025-01-21,SP-062,Douglas Petrov,Unscheduled / Other,Rescheduled,Client reported feeling more connected to community.
+LOG-0118,2025-05-08,SP-062,Douglas Petrov,3-Month Check-in,Completed,Caregiver also present on call. Both doing well.
+LOG-0119,2025-07-29,SP-062,Douglas Petrov,Unscheduled / Other,Declined,Reached client on callback after initial missed attempt.
+LOG-0120,2024-12-22,SP-063,Cora Nkemdirim,12-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0121,2025-04-12,SP-063,Cora Nkemdirim,12-Month Check-in,No Answer,No significant concerns. Regular check-in completed.
+LOG-0122,2025-06-13,SP-063,Cora Nkemdirim,3-Month Check-in,Completed,Referred to Art Therapy. Will follow up next cycle.
+LOG-0123,2026-02-16,SP-064,Gladys Park,Unscheduled / Other,No Answer,Reached client on callback after initial missed attempt.
+LOG-0124,2025-01-25,SP-065,Sylvia Mensah,3-Month Check-in,Left Voicemail,Discussed care plan. Next check-in scheduled.
+LOG-0125,2024-11-01,SP-066,Chester Lagrange,3-Month Check-in,Left Voicemail,Client mentioned mobility challenges. Escalated to care team.
+LOG-0126,2025-01-27,SP-066,Chester Lagrange,12-Month Check-in,No Answer,Flagged for follow-up with social worker re: housing concerns.
+LOG-0127,2025-05-24,SP-066,Chester Lagrange,3-Month Check-in,No Answer,Good conversation. Client asked about volunteer opportunities.
+LOG-0128,2024-05-08,SP-067,Bruce Patel,Unscheduled / Other,Completed,Reached client on callback after initial missed attempt.
+LOG-0129,2024-08-22,SP-067,Bruce Patel,6-Month Check-in,Rescheduled,Good conversation. Client asked about volunteer opportunities.
+LOG-0130,2024-04-20,SP-068,Clifton Singh,3-Month Check-in,Left Voicemail,Client mentioned mobility challenges. Escalated to care team.
+LOG-0131,2025-08-29,SP-069,Doris Khalil,3-Month Check-in,No Answer,Client shared positive feedback about the programme.
+LOG-0132,2025-12-23,SP-070,Leonard Popescu,6-Month Check-in,Left Voicemail,Client expressed gratitude for regular contact.
+LOG-0133,2026-03-10,SP-070,Leonard Popescu,3-Month Check-in,Declined,Discussed care plan. Next check-in scheduled.
+LOG-0134,2025-12-30,SP-071,Patricia Kovacs,3-Month Check-in,Completed,Caregiver also present on call. Both doing well.
+LOG-0135,2024-10-01,SP-072,Viola O'Brien,3-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0136,2024-12-15,SP-072,Viola O'Brien,3-Month Check-in,Left Voicemail,Caregiver also present on call. Both doing well.
+LOG-0137,2025-07-26,SP-073,Reginald Deschamps,3-Month Check-in,Left Voicemail,No significant concerns. Regular check-in completed.
+LOG-0138,2025-10-22,SP-073,Reginald Deschamps,6-Month Check-in,Completed,Caregiver also present on call. Both doing well.
+LOG-0139,2024-09-01,SP-074,Alvin Patel,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0140,2024-11-01,SP-074,Alvin Patel,6-Month Check-in,No Answer,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0141,2025-01-05,SP-075,Arthur Huang,12-Month Check-in,No Answer,Referred to the Knitting Circle. Will follow up next cycle.
+LOG-0142,2025-03-19,SP-075,Arthur Huang,12-Month Check-in,No Answer,Client shared positive feedback about the programme.
+LOG-0143,2025-05-30,SP-075,Arthur Huang,Unscheduled / Other,Completed,Discussed upcoming the Walking Programme at the centre. Client enthusiastic.
+LOG-0144,2025-08-26,SP-075,Arthur Huang,3-Month Check-in,Declined,No significant concerns. Regular check-in completed.
+LOG-0145,2024-12-10,SP-076,Frederick Moreau,6-Month Check-in,No Answer,Client mentioned mobility challenges. Escalated to care team.
+LOG-0146,2025-02-26,SP-076,Frederick Moreau,Unscheduled / Other,Completed,Flagged for follow-up with social worker re: housing concerns.
+LOG-0147,2025-06-11,SP-076,Frederick Moreau,Unscheduled / Other,Left Voicemail,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0148,2025-09-11,SP-076,Frederick Moreau,3-Month Check-in,Completed,Client reported feeling more connected to community.
+LOG-0149,2025-06-19,SP-077,Harvey Santos,6-Month Check-in,Left Voicemail,Client mentioned mobility challenges. Escalated to care team.
+LOG-0150,2025-09-16,SP-077,Harvey Santos,3-Month Check-in,Rescheduled,Caregiver also present on call. Both doing well.
+LOG-0151,2026-01-10,SP-077,Harvey Santos,3-Month Check-in,Left Voicemail,Discussed upcoming the Reading Group at the centre. Client enthusiastic.
+LOG-0152,2025-06-10,SP-078,Roland Bellamy,Unscheduled / Other,Rescheduled,Good conversation. Client asked about volunteer opportunities.
+LOG-0153,2025-08-13,SP-078,Roland Bellamy,12-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0154,2025-11-09,SP-078,Roland Bellamy,3-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0155,2025-06-03,SP-079,Bertha Fernandez,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0156,2025-08-29,SP-079,Bertha Fernandez,Unscheduled / Other,Completed,Reached client on callback after initial missed attempt.
+LOG-0157,2025-11-30,SP-079,Bertha Fernandez,3-Month Check-in,Completed,No significant concerns. Regular check-in completed.
+LOG-0158,2025-08-29,SP-080,Ethel Okonkwo,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0159,2025-11-13,SP-080,Ethel Okonkwo,3-Month Check-in,Completed,Client reported feeling more connected to community.
+LOG-0160,2026-02-21,SP-080,Ethel Okonkwo,6-Month Check-in,Completed,Referred to the Peer Support Group. Will follow up next cycle.
+LOG-0161,2025-12-31,SP-081,Clifton Nakamura,3-Month Check-in,Declined,Client shared positive feedback about the programme.
+LOG-0162,2024-08-16,SP-082,Ernest Patel,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0163,2024-10-20,SP-082,Ernest Patel,3-Month Check-in,Declined,Client is doing well. Expressed interest in joining the Peer Support Group.
+LOG-0164,2025-01-01,SP-082,Ernest Patel,6-Month Check-in,Rescheduled,Caregiver also present on call. Both doing well.
+LOG-0165,2025-05-16,SP-083,Marjorie O'Brien,12-Month Check-in,Completed,Reached client on callback after initial missed attempt.
+LOG-0166,2025-12-16,SP-084,Lillian Thompson,3-Month Check-in,No Answer,Discussed care plan. Next check-in scheduled.
+LOG-0167,2025-02-27,SP-085,Sylvia Asante,6-Month Check-in,No Answer,Client is adjusting well to bereavement group.
+LOG-0168,2025-05-11,SP-085,Sylvia Asante,3-Month Check-in,Left Voicemail,Client mentioned mobility challenges. Escalated to care team.
+LOG-0169,2025-09-03,SP-085,Sylvia Asante,12-Month Check-in,Left Voicemail,Client completed 12-month programme. Transitioning to independent participation.
+LOG-0170,2025-05-05,SP-086,Bertha Zukerman,3-Month Check-in,Left Voicemail,Reached client on callback after initial missed attempt.
+LOG-0171,2024-09-01,SP-087,Lorraine Okonkwo,3-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0172,2024-11-03,SP-087,Lorraine Okonkwo,Unscheduled / Other,Rescheduled,Referred to the Gardening Club. Will follow up next cycle.
+LOG-0173,2025-03-06,SP-088,Ina Park,6-Month Check-in,Left Voicemail,Client expressed gratitude for regular contact.
+LOG-0174,2025-02-02,SP-089,Theodore Kowalski,6-Month Check-in,Completed,Reached client on callback after initial missed attempt.
+LOG-0175,2025-05-04,SP-089,Theodore Kowalski,6-Month Check-in,No Answer,Client is doing well. Expressed interest in joining the Reading Group.
+LOG-0176,2025-08-01,SP-089,Theodore Kowalski,6-Month Check-in,Left Voicemail,Client reported feeling more connected to community.
+LOG-0177,2025-03-12,SP-090,Ina Kovacs,3-Month Check-in,No Answer,Client shared positive feedback about the programme.
+LOG-0178,2024-10-13,SP-091,Russell Nkemdirim,12-Month Check-in,Left Voicemail,No significant concerns. Regular check-in completed.
+LOG-0179,2025-01-29,SP-091,Russell Nkemdirim,3-Month Check-in,Left Voicemail,Good conversation. Client asked about volunteer opportunities.
+LOG-0180,2025-04-02,SP-091,Russell Nkemdirim,3-Month Check-in,Left Voicemail,Client shared positive feedback about the programme.
+LOG-0181,2025-07-27,SP-092,Phyllis Nakamura,Unscheduled / Other,No Answer,Reached client on callback after initial missed attempt.
+LOG-0182,2025-04-06,SP-093,Emma Lagrange,3-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0183,2025-06-11,SP-093,Emma Lagrange,Unscheduled / Other,Left Voicemail,Good conversation. Client asked about volunteer opportunities.
+LOG-0184,2025-09-14,SP-093,Emma Lagrange,3-Month Check-in,Rescheduled,Client mentioned mobility challenges. Escalated to care team.
+LOG-0185,2025-11-06,SP-094,Ralph Khalil,3-Month Check-in,Left Voicemail,Client is doing well. Expressed interest in joining the Bridge Club.
+LOG-0186,2026-02-25,SP-094,Ralph Khalil,6-Month Check-in,Completed,Client is adjusting well to bereavement group.
+LOG-0187,2025-12-14,SP-095,Rose Bauer,3-Month Check-in,Completed,Client mentioned mobility challenges. Escalated to care team.
+LOG-0188,2026-03-09,SP-095,Rose Bauer,6-Month Check-in,Left Voicemail,Client shared positive feedback about the programme.
+LOG-0189,2026-03-11,SP-096,Gladys Diallo,3-Month Check-in,No Answer,Client is adjusting well to bereavement group.
+LOG-0190,2024-07-10,SP-097,Irene Rashid,6-Month Check-in,Rescheduled,Discussed care plan. Next check-in scheduled.
+LOG-0191,2025-08-28,SP-098,Russell Andersen,6-Month Check-in,No Answer,Client expressed gratitude for regular contact.
+LOG-0192,2025-11-12,SP-098,Russell Andersen,6-Month Check-in,Completed,Discussed care plan. Next check-in scheduled.
+LOG-0193,2026-02-26,SP-098,Russell Andersen,6-Month Check-in,Completed,Client is doing well. Expressed interest in joining the Peer Support Group.
+LOG-0194,2026-03-09,SP-099,Opal Patel,3-Month Check-in,Declined,Caregiver also present on call. Both doing well.
+LOG-0195,2026-03-10,SP-100,Leonard Bergström,3-Month Check-in,No Answer,Discussed upcoming Art Therapy at the centre. Client enthusiastic.

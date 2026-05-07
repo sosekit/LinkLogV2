@@ -1,0 +1,525 @@
+
+Social Prescribing
+Client Management System
+
+User Manual & Technical Reference
+Older Adult Centres' Association of Ontario (OACAO)
+Seniors Active Living Centre Programme  |  Version 3.0
+
+About This Document
+This manual covers everything SALC staff need to use the SP-CMS dashboard effectively — from first-time setup through daily operations, data entry, editing client records, and understanding how the folder-based data loading works.
+Version 3.0 reflects significant updates including folder-based automatic CSV loading, inline client record editing, updated status options, and new data fields. Staff familiar with earlier versions should review Chapters 2, 5, and 6 in particular.
+
+Store this document alongside the dashboard files on your PHIPA-compliant internal drive or SharePoint.
+
+Table of Contents
+
+1.  System Overview	3
+2.  First-Time Setup — Loading Your Data	4
+3.  Daily Workflow	6
+4.  Logging Calls	7
+5.  Adding a New Client	8
+6.  Editing and Managing Client Records	10
+7.  The Client Directory	12
+8.  The Interaction Log	14
+9.  Dashboard Metrics Explained	15
+10.  Database Structure Reference	17
+11.  Privacy and Data Security	20
+12.  Troubleshooting	21
+13.  Quick Reference Card	23
+
+1.  System Overview
+The SP-CMS is a browser-based dashboard that manages the full social prescribing workflow for SALC staff. All data is stored in two plain CSV files that live in the same folder as the dashboard file itself.
+
+File Structure
+Keep all files in one dedicated folder — for example 'SP-CMS' on your Desktop or shared drive:
+
+File
+Purpose
+SP_Dashboard.html
+The dashboard application. Open in Chrome or Edge.
+SP_Clients.csv
+Master client database. One row per enrolled senior.
+SP_Interaction_Log.csv
+Complete call history. One row per interaction.
+SP_Assessment_Form.docx
+Reference assessment form template.
+SP_User_Manual.docx
+This document.
+
+What the System Does
+	•	Calculates 3-month, 6-month, and 12-month follow-up dates automatically from each senior's enrollment date.
+	•	Provides a prioritised daily call list in three sections: overdue, due within 7 days, and incoming next week.
+	•	Maintains complete client profiles including demographics, referral, transportation, accessibility, hobbies, file location, and status.
+	•	Records every call interaction with outcome, staff notes, and interaction type.
+	•	Writes all changes back to the CSV files on disk instantly — no manual export required.
+
+Browser Requirement
+The dashboard requires Google Chrome or Microsoft Edge. Firefox and Safari are not supported. The File System Access API — which enables reading and writing your CSV files — is only available in Chromium-based browsers.
+
+2.  First-Time Setup — Loading Your Data
+The dashboard automatically detects the folder it lives in and displays the full path in the dark bar at the top. The exact navigation shortcut differs slightly between macOS and Windows — both are covered below.
+
+Step-by-Step
+	•	Place SP_Dashboard.html, SP_Clients.csv, and SP_Interaction_Log.csv in the same folder.
+	•	Open SP_Dashboard.html in Google Chrome or Microsoft Edge.
+	•	The dark bar shows the detected folder path — e.g. /Users/yourname/Desktop/SP-CMS on Mac, or C:\Users\yourname\Desktop\SP-CMS on Windows.
+	•	Click Copy Path — the folder path is copied to your clipboard.
+	•	Click Select Folder — the OS folder picker opens.
+	•	Navigate to your folder using the method for your operating system (see table below), then confirm.
+	•	Chrome may ask 'Allow this page to edit files?' — click Allow.
+	•	The dashboard loads both CSVs automatically and the KPI cards populate.
+
+Step
+macOS
+Windows
+Open 'Go to' prompt
+Press Cmd+Shift+G. A text box appears at the bottom of the picker.
+Click the address bar at the top of the folder picker.
+Enter the path
+Paste the copied path and press Enter.
+Paste the copied path and press Enter.
+Confirm selection
+The picker navigates to the folder. Click Select.
+The picker navigates to the folder. Click OK or Select Folder.
+
+Why the Picker Doesn't Open Automatically
+Browsers enforce that folder selection must come from a deliberate user click — this cannot be bypassed by the dashboard.
+The Copy Path button and the OS-specific shortcut are provided to make navigation as fast as possible. The hint text in the dark bar always shows the correct instructions for your operating system.
+
+Each New Browser Session
+Chrome does not retain file access permissions between sessions. Each time you open the dashboard in a new browser window, repeat the Copy Path → Select Folder steps. This takes under 30 seconds once you are familiar with the process.
+
+Changing the Data Folder
+If your CSV files are in a different folder, click Change Folder in the top bar at any time. The dashboard will read the new CSVs and refresh all data immediately.
+
+Confirming a Successful Load
+When both files are found, the top bar shows a green pill for each: ✓ SP_Clients.csv and ✓ SP_Interaction_Log.csv. The hint text updates to confirm the folder name and that all changes will save automatically. If a pill is red (✗), that file was not found — check that the filename matches exactly and try again.
+
+3.  Daily Workflow
+A typical SALC staff member's daily routine follows a four-step pattern.
+
+Step 1 — Open and Load
+Open SP_Dashboard.html in Chrome or Edge. Click Copy Path, then click Select Folder. In the picker, use Cmd+Shift+G (macOS) or click the address bar (Windows) to paste the path and navigate directly to your folder. Confirm selection and click Allow when Chrome asks for file edit permission.
+
+Step 2 — Review the Priority List
+The Scheduled Calls — Priority List panel divides clients into three urgency sections:
+
+Section
+Description
+Due Within 7 Days
+Clients whose 3-month follow-up falls within the next 7 calendar days. Act before they become overdue.
+Overdue — Missed Checkpoints
+Clients whose follow-up date has already passed. Highest priority.
+Incoming — Following Week
+Clients due in the 8–14 day window. Use to plan ahead and balance call volume.
+
+Step 3 — Make Your Calls
+Work through the list. Each row shows the client name, phone number, follow-up date, progress stage, and schedule status. Click Log Call next to any client to open the logging modal with their name pre-filled.
+
+Step 4 — Log Each Outcome Immediately
+After every call attempt, log the outcome before moving to the next client. See Chapter 4 for full logging instructions. Changes are written to SP_Interaction_Log.csv on disk the moment you click Save Entry.
+
+4.  Logging Calls
+Every touchpoint — completed calls, voicemails, and unanswered calls — must be logged. This keeps the priority list accurate and satisfies the 3/6/12-month reporting requirements.
+
+How to Log a Call
+	•	Click + Log Call in the top-right corner, or click Log Call next to a specific client in the priority list.
+	•	Select the client (pre-selected if opened from a row).
+	•	Confirm or adjust the Date of Call.
+	•	Select Interaction Type: 3-Month Check-in, 6-Month Check-in, 12-Month Check-in, or Unscheduled / Other.
+	•	Select the Outcome from the dropdown.
+	•	Enter Staff Notes — a brief summary of the conversation, concerns, and next steps.
+	•	Click Save Entry. The entry is written to SP_Interaction_Log.csv immediately.
+
+Call Outcomes
+Outcome
+When to Use
+Completed
+You spoke with the client and the conversation was substantive.
+Left Voicemail
+You reached voicemail and left a message.
+No Answer
+The phone rang but no one answered.
+Rescheduled
+The client asked to be called back at a specific time.
+Declined
+The client requested not to be contacted.
+
+Log Every Attempt
+Log every call attempt, not just completed ones. A pattern of No Answer or Left Voicemail entries demonstrates due diligence in the programme record.
+
+5.  Adding a New Client
+When a new senior is enrolled, add them to the Client Directory. The system calculates their follow-up dates immediately and includes them in the priority list from day one.
+
+How to Add a Client
+	•	Navigate to the Client Directory page using the left sidebar.
+	•	Click the Add Client button in the top-right corner.
+	•	Complete all fields in the form.
+	•	Click Add Client. The new record is saved to SP_Clients.csv immediately.
+
+Client Profile Fields
+Fields appear in the form in the following order:
+
+Field
+Notes
+Full Name
+Legal full name. Required.
+Phone
+Primary contact number including area code.
+Birth Date
+Used to calculate and display the client's current age.
+Enrollment Date
+The official programme start date. Required. All follow-up dates are calculated from this field — double-check against intake paperwork.
+Referral Source
+Dropdown: Doctor/GP, Self-referral, Family/Friend, Community Worker, Hospital, Social Worker, Clinician.
+Status
+Active, Discontinued, or Graduated. Changing this field affects whether the Reason of Discontinue field below is editable.
+Reason of Discontinue
+Appears directly below Status. Greyed out and locked for Active and Graduated clients. Activates automatically when Status is set to Discontinued. e.g. Health decline, Moved away, Request of client.
+Transportation
+How the senior travels to centre programmes. Dropdown: Independent, Family Support, Transit/TTC, Paratransit, Requires Accompaniment, N/A — Remote Only.
+Referral Reason
+The presenting need at referral. e.g. Social Isolation, Post-discharge Support.
+Hobbies and Interests
+Used to personalise conversations and match to programmes.
+Accessibility Needs and Preferences
+Accommodation requirements and call timing preferences.
+File Location
+Physical file storage location for paper records. e.g. Cabinet A. This is not a digital file path.
+
+Reason of Discontinue is Conditional
+The Reason of Discontinue field is greyed out and cannot be edited when a client's status is Active or Graduated.
+It activates automatically when you select Discontinued from the Status dropdown.
+If you change the status back to Active, the field is cleared and locked again.
+
+Enrollment Date is Critical
+The Enrollment Date drives every follow-up calculation for the life of the client record. An incorrect date will produce wrong 3mo/6mo/12mo due dates permanently.
+
+6.  Editing and Managing Client Records
+Every client record can be edited at any time by clicking on their row in the Client Directory table. This opens the same form used to add a client, pre-filled with their current information.
+
+How to Edit a Client
+	•	Navigate to the Client Directory page.
+	•	Click anywhere on the client's row. The row highlights teal to confirm it is clickable.
+	•	The Edit Client modal opens showing the client's name and ID at the top, with all fields pre-filled.
+	•	Make your changes. Fields behave identically to the Add Client form.
+	•	Click Save Changes. All edits are written to SP_Clients.csv immediately. The client's name is also updated in any existing log entries if you changed it.
+
+Client Status Options
+Status
+Meaning
+Effect on Scheduling
+Active
+Client is currently receiving social prescribing services.
+Appears in priority list. Follow-up dates calculated and monitored.
+Discontinued
+Client has left the programme — voluntarily or otherwise.
+Excluded from priority list. Schedule status shows N/A. Reason of Discontinue field is required.
+Graduated
+Client has successfully completed the full programme.
+Excluded from priority list. Schedule status shows N/A. Progress tag shows N/A.
+
+On Hold and Withdrawn are now Discontinued
+In previous versions, clients could be marked 'On Hold' or 'Withdrawn'. These have been consolidated into a single 'Discontinued' status.
+Existing clients with those statuses have been automatically migrated. Their former status (e.g. 'Withdrawn') has been carried over into the Reason of Discontinue field to preserve the history.
+
+Deleting a Client Record
+The Edit Client modal includes a Delete button. Clicking it shows a confirmation prompt before removing the client from the directory. Once deleted, the client is removed from SP_Clients.csv on disk. This action cannot be undone — consider setting the client to Discontinued rather than deleting if you need to preserve the programme history.
+
+7.  The Client Directory
+The Client Directory page shows all registered seniors with their full profile, progress stage, and current schedule status. The table scrolls horizontally to display all columns — use your trackpad or horizontal scrollbar to navigate right.
+
+Search and Filter
+	•	The search bar matches against client name, client ID, referral source, and referral reason simultaneously.
+	•	The Status filter narrows to Active, Discontinued, or Graduated clients.
+	•	The Schedule filter shows only clients who are Overdue, Due Today, or On-Track.
+	•	The Progress filter shows clients at a specific tenure stage.
+	•	All filters can be combined. For example: Status = Active and Schedule = Overdue shows all active clients needing immediate attention.
+
+Table Columns
+Column
+Description
+ID
+Client ID in SP-XXX format. Read-only.
+Name
+Client full name. Accessibility needs shown below in smaller text.
+Age
+Current age in years.
+Phone
+Primary contact number.
+Enrolled
+Enrollment date in YYYY-MM-DD format.
+Transport
+Transportation mode for attending centre programmes.
+Referral
+Referral source.
+File Location
+Physical file location for paper records. e.g. Cabinet A.
+Status
+Active, Discontinued, or Graduated.
+Reason of Discontinue
+Reason shown only for Discontinued clients. Dash for all others.
+Progress
+Tenure stage: <3 months, 3+ months, 6+ months, 12+ months, or N/A.
+3mo Due
+3-month follow-up due date.
+6mo Due
+6-month follow-up due date.
+Schedule
+Live scheduling status: On-Track, Overdue, Due Today, or N/A.
+
+Progress Tags
+Tag
+Meaning
+< 3 months
+Enrolled fewer than 90 days ago. First check-in not yet due.
+3+ months
+90–179 days enrolled. 3-month check-in due or recently completed.
+6+ months
+180–364 days enrolled. 6-month check-in due or recently completed.
+12+ months
+365 or more days enrolled. 12-month check-in due or recently completed.
+N/A
+Client status is Discontinued or Graduated. No scheduling applies.
+
+8.  The Interaction Log
+The Interaction Log is the complete chronological record of every call touchpoint across all clients. It is the primary audit trail for OACAO reporting and programme compliance.
+
+Viewing and Filtering
+	•	Entries are sorted with the most recent at the top.
+	•	The search bar matches against client name, client ID, interaction type, outcome, and staff notes.
+	•	The Outcome filter narrows to a specific result.
+	•	The Type filter narrows to a specific interaction type.
+
+Log Entry Fields
+Field
+Description
+Log ID
+Auto-generated unique identifier. Format: LOG-XXXX.
+Date
+Date the call was attempted or completed.
+Client
+Client name and ID, linked to the client record.
+Type
+3-Month Check-in, 6-Month Check-in, 12-Month Check-in, or Unscheduled / Other.
+Outcome
+Result of the call. See Chapter 4 for outcome definitions.
+Notes
+Staff notes from the interaction.
+
+Writing Good Staff Notes
+Notes do not need to be lengthy but should capture: how the client is doing, any changes in health or circumstances, programmes of interest, and agreed next steps. Future staff members rely on these notes for continuity of care.
+
+9.  Dashboard Metrics Explained
+The main Dashboard page provides an at-a-glance view of programme health. Every figure is calculated live from the connected CSV files and updates immediately when new data is entered.
+
+KPI Cards
+Card
+Calculation
+Total Active Clients
+Count of all clients where Status = Active.
+Overdue Follow-ups
+Count of Active clients whose 3-month due date is earlier than today.
+Due This Week
+Count of Active clients whose 3-month due date falls within the next 7 calendar days.
+New Enrollments This Week
+Count of clients whose Enrollment Date falls within the current calendar week.
+
+Checkpoint Progress Chart
+Shows the distribution of active clients across the four programme tenure stages. Useful for supervisors assessing whether the programme caseload is skewing toward new or long-term clients.
+
+Client Status Breakdown
+Donut chart and bar breakdown of all client records by status: Active, Discontinued, and Graduated.
+
+Staff Activity — Call Volume
+Bar chart showing total log entries per month for the past six months. The current month is highlighted in teal. A consistently low bar may indicate call logging is not keeping pace with actual activity.
+
+Call Outcome Summary
+Horizontal breakdown of all logged interactions by outcome — counts and percentages. A high proportion of Left Voicemail or No Answer over multiple months may warrant a review of contact strategies or client preferences.
+
+10.  Database Structure Reference
+Both CSV files use a fixed column structure. Do not rename, remove, or reorder columns. If editing directly in Excel, always save as CSV (not .xlsx) before reloading in the dashboard.
+
+10.1  SP_Clients.csv — All Columns
+Column
+Data Type
+Description
+Client_ID
+Text
+Unique identifier. Format SP-XXX. Auto-assigned.
+Full_Name
+Text
+Legal full name.
+Phone
+Text
+Primary contact number.
+Birth_Date
+Date
+Date of birth. YYYY-MM-DD.
+Age
+Integer
+Age at time of record creation.
+Enrollment_Date
+Date
+Programme start date. YYYY-MM-DD. Drives all due-date calculations.
+Status
+Dropdown
+Active / Discontinued / Graduated.
+Transportation
+Dropdown
+Mode of travel: Independent, Family Support, Transit/TTC, Paratransit, Requires Accompaniment, N/A — Remote Only.
+Referral_Source
+Dropdown
+Referring entity: Doctor/GP, Self-referral, Family/Friend, Community Worker, Hospital, Social Worker, Clinician.
+File_Location
+Text
+Physical file storage location for paper records. e.g. Cabinet A.
+Reason_of_Discontinue
+Text
+Required when Status = Discontinued. Empty for Active and Graduated clients.
+Referral_Reason
+Text
+Presenting need at referral.
+Accessibility_Needs
+Text
+Accommodation requirements and call preferences.
+Hobbies
+Text
+Client interests for personalised engagement.
+Preferences
+Text
+Call timing preferences.
+3mo_Due_Date
+Date
+Enrollment Date + 90 days. YYYY-MM-DD.
+6mo_Due_Date
+Date
+Enrollment Date + 180 days. YYYY-MM-DD.
+12mo_Due_Date
+Date
+Enrollment Date + 365 days. YYYY-MM-DD.
+Progress
+Calculated
+Auto-tag: <3 months, 3+ months, 6+ months, 12+ months, or N/A.
+Call_Schedule
+Calculated
+Last-recorded schedule status. Recalculated live by the dashboard.
+
+10.2  SP_Interaction_Log.csv — All Columns
+Column
+Data Type
+Description
+Log_ID
+Text
+Unique identifier. Format LOG-XXXX. Auto-assigned.
+Date_of_Call
+Date
+Date of call attempt. YYYY-MM-DD.
+Client_ID
+Text
+Foreign key linking to SP_Clients.csv.
+Client_Name
+Text
+Auto-populated from Client_ID at time of logging.
+Interaction_Type
+Dropdown
+3-Month Check-in / 6-Month Check-in / 12-Month Check-in / Unscheduled / Other.
+Outcome
+Dropdown
+Completed / Left Voicemail / No Answer / Rescheduled / Declined.
+Staff_Notes
+Text
+Free text summary of the interaction.
+
+11.  Privacy and Data Security
+PHIPA Compliance
+The SP-CMS handles personal health information as defined under the Personal Health Information Protection Act (PHIPA, Ontario). All client data remains on the user's local machine or organisation-controlled storage. The dashboard makes no outbound data transmissions except loading Google Fonts for typography.
+
+CSV files must be stored on one of:
+	•	A password-protected SALC internal server.
+	•	A PHIPA-compliant Microsoft 365 SharePoint site with appropriate access controls.
+	•	A locally encrypted machine (FileVault on Mac, BitLocker on Windows).
+
+Prohibited Storage
+Do not store CSV files on personal devices, personal cloud accounts (Google Drive personal, Dropbox personal, iCloud personal), or unencrypted USB drives. The CSV files contain personal health information — a breach must be reported under OACAO's privacy incident response procedure.
+
+Access Control
+	•	Only authorised SALC staff should have access to the folder containing the CSV files.
+	•	When sharing via SharePoint, grant the minimum necessary permissions.
+	•	Revoke access promptly when a staff member leaves the organisation.
+
+12.  Troubleshooting
+Problem
+Solution
+The folder picker opens but I can't find my folder.
+Click Copy Path in the top bar first. Then in the picker: on macOS press Cmd+Shift+G, paste the path, and press Enter; on Windows click the address bar at the top of the picker, paste the path, and press Enter. This navigates directly to the correct folder.
+Dashboard shows dashes in all KPI cards after selecting a folder.
+The folder did not contain both CSV files. Check that SP_Clients.csv and SP_Interaction_Log.csv are in the selected folder and that the filenames match exactly (case-sensitive on Mac).
+A red ✗ pill appears next to a filename.
+That CSV was not found in the selected folder. Ensure the file exists in the same folder as SP_Dashboard.html and try selecting the folder again.
+Changes are not saving to the CSV.
+Chrome requires write permission per session. When prompted 'Allow this page to edit files?', click Allow. If you declined, close and reopen the file.
+A client does not appear in the priority list even though they are overdue.
+Check that the client's Status is Active. Discontinued and Graduated clients are excluded from scheduling.
+I need to update a client's status from Withdrawn or On Hold.
+These statuses no longer exist. Open the client's record by clicking their row and set Status to Discontinued. The Reason of Discontinue field will activate for you to enter the reason.
+The Reason of Discontinue field is greyed out and I can't type in it.
+The field is intentionally locked when Status is Active or Graduated. Change Status to Discontinued first — the field will activate automatically.
+The client directory table is cut off on the right.
+The table scrolls horizontally. Use your trackpad or the horizontal scrollbar at the bottom of the table to scroll right and see all columns.
+New clients added via the dashboard are not visible in Excel.
+Close the dashboard, open Excel, check the CSV, then reload. The CSV is plain text — it can be opened in any spreadsheet application.
+The 'Requires Chrome or Edge' warning appears.
+You are using Firefox, Safari, or another browser. The File System Access API is only available in Chrome and Edge. Reopen the HTML file in Chrome.
+
+13.  Quick Reference Card
+Print or cut out this page for staff desks.
+
+Daily Checklist
+	•	Open SP_Dashboard.html in Chrome or Edge.
+	•	In the dark bar: click Copy Path, then click Select Folder.
+	•	macOS: In the folder picker press Cmd+Shift+G, paste the path, press Enter, click Select.
+	•	Windows: In the folder picker click the address bar, paste the path, press Enter, click OK.
+	•	Click Allow when Chrome asks for file edit permission.
+	•	Review the Scheduled Calls — Priority List on the Dashboard.
+	•	Work through Overdue calls first, then Due Within 7 Days.
+	•	Log every call outcome before moving to the next client.
+
+Key Shortcuts and Tips
+	•	macOS — folder picker shortcut: Cmd+Shift+G opens a 'Go to folder' prompt where you can paste the path.
+	•	Windows — folder picker shortcut: click the address bar at the top of the picker, then paste the path.
+	•	The hint text in the dark bar always shows the correct shortcut for your operating system automatically.
+	•	Click any row in the Client Directory to open and edit that client's profile.
+	•	Click Log Call next to a client name to pre-fill the client field in the log modal.
+	•	The Reason of Discontinue field sits directly below Status and activates automatically when Status is set to Discontinued.
+	•	File Location stores the physical cabinet or folder reference — e.g. Cabinet A — not a digital file path.
+	•	The green 'Saved to disk' indicator in the top bar confirms every write was successful.
+
+Status Reference
+Status
+Use When
+Scheduling
+Active
+Client is enrolled and receiving services.
+Included in priority list.
+Discontinued
+Client has left the programme for any reason. Enter reason in the Reason of Discontinue field.
+Excluded. Schedule = N/A.
+Graduated
+Client completed the full programme.
+Excluded. Schedule = N/A.
+
+Key Contacts
+Role
+Responsibility
+SALC Programme Coordinator
+Day-to-day use, data entry, call logging.
+SALC Manager / Supervisor
+Client record oversight, status changes, data quality review.
+OACAO Programme Lead
+System updates, reporting requirements, PHIPA guidance.
+IT / Systems Administrator
+File storage, SharePoint access, backup procedures.
+
+This document is confidential and intended for authorised SALC staff only. Store in accordance with your organisation's document management policy.
