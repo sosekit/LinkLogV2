@@ -486,16 +486,6 @@ function serCSV(rows){
   return[hdrs.join(',')].concat(rows.map(function(r){return hdrs.map(function(h){return esc(r[h])}).join(',')})).join('\n')+'\n';
 }
 
-async function pickFolder(){
-  if(!fsaOK){showToast('Requires Chrome or Edge.');return}
-  try{
-    var dir=await window.showDirectoryPicker({mode:'readwrite'});
-    await loadFromDir(dir);
-  }catch(e){
-    if(e.name!=='AbortError') showToast('Could not open folder: '+e.message);
-  }
-}
-
 async function loadFromDir(dir){
   fh._dir=dir;
   var loaded=[];
